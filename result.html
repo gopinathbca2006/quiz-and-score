@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Result</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1 align="center">Quiz Result</h1>
+
+<hr>
+
+<h2 align="center" id="result"></h2>
+
+<br>
+
+<center>
+<button onclick="restart()">Try Again</button>
+</center>
+
+<script>
+
+var marks = localStorage.getItem("marks");
+
+document.getElementById("result").innerHTML =
+"Your Score is : " + marks + " / 5";
+
+function restart(){
+    window.location = "quiz.html";
+}
+
+</script>
+
+</body>
+
+<hr>
+
+<footer>
+    <p> @2026 Quiz and Score Tracker | Developed by EzhilEniya</p>
+</footer>
+</html>
